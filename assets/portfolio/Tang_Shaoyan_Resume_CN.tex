@@ -16,14 +16,14 @@
 % OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 % SOFTWARE.
 % Original: https://github.com/jakeryang/resume
-% Template: Jake's Resume, A4 single-column adaptation.
+% Template: Jake's Resume, A4 single-column adaptation (NUS ECE CEG5001 Chinese Academic/Engineering CV).
 % Compile with XeLaTeX. PDF delivered using ReportLab: no local LaTeX engine.
-\documentclass[a4paper,11pt]{article}
+\documentclass[a4paper,10pt]{article}
 \usepackage{fontspec}
 \setmainfont{Times New Roman}
 \usepackage{xeCJK}
 \setCJKmainfont{SimSun}[BoldFont=SimHei]
-\usepackage[a4paper,left=15mm,right=15mm,top=11.3mm,bottom=11.3mm]{geometry}
+\usepackage[a4paper,left=13.8mm,right=13.8mm,top=9.2mm,bottom=9.2mm]{geometry}
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
@@ -32,91 +32,68 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \raggedright\raggedbottom\urlstyle{same}
-\titleformat{\section}{\large\scshape\raggedright}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{8pt}{4pt}
-\newcommand{\resumeSubheading}[3]{\textbf{#1}\hfill{\small #3}\\{\small\textit{#2}}\par\vspace{3pt}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=13pt,label=\textbullet,itemsep=2.5pt,topsep=3pt,parsep=0pt]\fontsize{11pt}{15.5pt}\selectfont}
+\titleformat{\section}{\large\bfseries\raggedright}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{5.5pt}{2.5pt}
+\newcommand{\resumeSubheading}[3]{\textbf{#1}\hfill{\small #3}\\{\small #2}\par\vspace{1.8pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=12pt,label=\textbullet,itemsep=1.3pt,topsep=1.8pt,parsep=0pt]\fontsize{9.1pt}{11.7pt}\selectfont}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{2pt}}
 \newcommand{\resumeItem}[1]{\item #1}
-\hypersetup{pdfauthor={唐劭岩}}
+\hypersetup{pdftitle={唐劭岩 - NUS ECE 计算机工程学术与工程简历},pdfauthor={唐劭岩}}
 \begin{document}
 
 \begin{center}
-{\Huge\bfseries 唐劭岩}\\[3pt]
-{\small 技术实践 | 计算成像、AI 与三维交互}\\[3pt]
-{\small \href{mailto:3674603818@qq.com}{3674603818@qq.com} $|$ +86 153 0569 8620}\\[2pt]
-{\small \href{https://github.com/Zukunft39}{github.com/Zukunft39} $|$ \href{https://zukunft39.github.io}{zukunft39.github.io}}
+{\Huge\bfseries 唐劭岩}\\[2pt]
+{\small 新加坡国立大学（NUS）计算机工程硕士 $|$ AI 系统、多模态工作流与三维交互仿真}\\[2pt]
+{\small 邮箱：\href{mailto:tangshaoyan@u.nus.edu}{tangshaoyan@u.nus.edu} $|$ 电话：+65 8515 7070}\\[2pt]
+{\small 个人主页：\href{https://Zukunft39.github.io}{\textbf{https://Zukunft39.github.io}} $|$ GitHub：\href{https://github.com/Zukunft39}{github.com/Zukunft39}}
 \end{center}\vspace{-6pt}
+
 \section{教育背景}
-\resumeSubheading{新加坡国立大学（NUS）}{计算机工程 · 硕士在读}{2026.08—2028.02（预计）}
-\resumeSubheading{电子科技大学}{软件工程 · 工学学士}{2022.09—2026.06}
-\section{技术项目与课程实验}
-\resumeSubheading{\href{https://github.com/Zukunft39/VRMicroscope}{VRMicroscope｜计算成像与 AI 辅助虚拟显微镜}}{Unity / C\# / Python · 教学仿真与交互实现}{2024.07—2026.10}
+\resumeSubheading{新加坡国立大学（NUS）}{计算机工程硕士（Machine Intelligence and Applications 方向）}{2026.08 — 2028.02（预计）}
 \resumeItemListStart
-\resumeItem{实现可分离 radix-2 二维 FFT、Hann 加窗与对数幅度归一化，将样本纹理转换为可观察的空间频谱。}
-\resumeItem{以复频谱平移、双线性采样和瞳孔支撑范围模拟 SIM 频率混合，展示三方向频域覆盖，用于成像原理教学。}
-\resumeItem{搭建 Python HTTP 后端，接入 DeepSeek 与 Groq/Whisper；结合场景状态校验结构化响应，实现语音引导、组件定位与高亮。}
+\resumeItem{核心课程：CEG5304 深度学习、CEG5306 机器人与具身智能、EE4211 机器学习与 IoT、CEG5301 机器学习（Sem 2）、CEG5101/5104 网络通信。}
 \resumeItemListEnd
-\resumeSubheading{\href{https://zukunft39.github.io/projects/denoising.html}{图像去噪与表征学习}}{NUS CEG5304 课程实验 · NumPy / PyTorch}{2026.08—2026.09}
+\resumeSubheading{电子科技大学（UESTC）}{软件工程 · 工学学士 $|$ GPA：3.87/4.00（加权均分 86.4/100）}{2022.09 — 2026.06}
 \resumeItemListStart
-\resumeItem{完成 NumPy 前反向传播与有限差分梯度检查，在 Fashion-MNIST 上实现卷积自编码器与去噪自编码器（AE/DAE）。}
-\resumeItem{比较干净、遮挡及不同高斯噪声条件下的重建，评估 16/64 维瓶颈与冻结编码器线性探针，分析噪声分布变化下的泛化差异。}
+\resumeItem{主修高分课：图形与动画 I/II（96、93）、编译（92）、认知计算（90）、操作系统（87）、体系结构（86）、概率统计（85）。}
 \resumeItemListEnd
-\resumeSubheading{\href{https://zukunft39.github.io/projects/reconstruction.html}{多视图三维重建与引擎展示}}{本科三人团队课设 · 个人负责采集、预处理与场景/显示适配}{约 2023.09—2025.01}
+\section{实习经历}
+\resumeSubheading{腾讯 IEG（游戏前沿技术部 - 游戏 AI 引擎部）}{AI \& Game Systems 实习生 $|$ Coding Agent、自动化评测与 AI 业务落地}{2026.12 — 至今}
 \resumeItemListStart
-\resumeItem{参与多视图数据采集、图像预处理及 Unity 端网格体/点云展示；协作研究 PLY 导入，使用开源 NeRF 工具链的团队输出。}
-\resumeItem{负责重建目标选择与场景重建，使用 RealityCapture、Blender 整理环境资产，支持团队 UE/AirSim 仿真场景集成。}
+\resumeItem{基于 Python 与 Coding Agent（Claude Code）搭建 Skill 自动化工作流与 LLM/VLM API 管线，面向游戏项目组完成 AI 能力原型开发与集成落地。}
+\resumeItem{设计结构化评测脚本与验证流程，对多模态/智能体管线输出开展系统性评测，推动前沿 AI 工具与传统游戏研发管线对接。}
 \resumeItemListEnd
-\resumeSubheading{\href{https://zukunft39.github.io/projects/control.html}{仿真控制、记忆与安全约束}}{NUS CEG5306 课程实验 · Python / NumPy}{2026 年秋季}
+\resumeSubheading{\href{https://Zukunft39.github.io/projects/tencent.html}{腾讯 IEG（魔方工作室群 -《暗区突围》手游）}}{产品一组实习生 $|$ 工具链与配置系统}{2026.05 — 2026.08}
 \resumeItemListStart
-\resumeItem{基于 gym-pybullet-drones 开展 PPO 悬停与目标控制实验，用轨迹和控制误差检查策略表现。}
-\resumeItem{实现二维 CBF 安全过滤，并对比记忆型 Q-learning、仅观测策略与 RNN REINFORCE，分析部分可观测任务中的记忆作用。}
+\resumeItem{用 Python（Tkinter、openpyxl、dataclasses）开发配置编译器，将结构化文档转为经校验的节点/对白表并防覆盖，手工准备由数十小时缩至分钟级。}
+\resumeItem{独立开发 JS/HTML5 状态机原型，支持关卡编辑、撤销/重做快照、JSON 导入导出与自动求解，辅助客户端配置对接。}
+\resumeItemListEnd
+\resumeSubheading{\href{https://Zukunft39.github.io/projects/netease.html}{网易雷火（《界外狂潮》）}}{游戏系统策划实习生 $|$ 战斗状态机与 UE 资产工具（UE / Lua）}{2025.03 — 2025.07}
+\resumeItemListStart
+\resumeItem{基于 UE 原生蓝图与项目组 Lua 工具链实现并验证角色行为状态机；编写 UE Editor Python 批量工具自动完成 Shader、材质与贴图替换及打包上传，将单次操作从 30+ 分钟缩至几分钟。}
+\resumeItemListEnd
+\section{核心技术与科研项目}
+\resumeSubheading{\href{https://github.com/Zukunft39/VRMicroscope}{VRMicroscope：计算成像与 LLM 引导虚拟显微镜仿真}}{Unity / C\# / Python / XR Interaction Toolkit $|$ 本科毕业设计（86.18/100）}{2024.07 — 2026.10}
+\resumeItemListStart
+\resumeItem{在 C\#/Unity 中实现可分离 radix-2 二维 FFT、Hann 加窗、对数幅度归一化及复频谱平移 SIM 频率混合模块，实时仿真空间频谱与三方向瞳孔支撑覆盖。}
+\resumeItem{搭建 Python HTTP 后端接入 DeepSeek LLM 与 Groq Whisper 语音 API，结合运行时三维场景状态校验结构化 JSON，实现语音引导下的组件定位与视觉高亮。}
+\resumeItem{基于 Unity XR Interaction Toolkit 构建模块化光学组件拆装交互、分步引导教程与数值孔径虚拟实验。}
+\resumeItemListEnd
+\resumeSubheading{\href{https://Zukunft39.github.io/projects/denoising.html}{深度学习、多模态生成评测与安全强化学习控制实验}}{NUS CEG5304 \& CEG5306 课程实验 $|$ PyTorch / NumPy / Stable-Baselines3 / PyBullet}{2026.08 — 2026.11}
+\resumeItemListStart
+\resumeItem{完成梯度校验的 NumPy 前反向传播与 PyTorch 卷积 AE/DAE：DAE-64 将 50\% 遮挡 MSE 降至 0.015（AE 为 0.067），并揭示 σ=0.4 高斯噪声 OOD 退化（0.121 对 0.036）。}
+\resumeItem{在 gym-pybullet-drones 训练 PPO 四旋翼控制（审计 SB3 v2.0.0 网络结构与 GAE 损失），实现二维 CBF 安全过滤，对比记忆 Q-learning 与 16 单元 RNN。}
+\resumeItem{为文生图与图像编辑设计预注册 Prompt 消融与跨工具评测协议，基于固定空间/数量/文本约束审计失败模式。}
+\resumeItemListEnd
+\resumeSubheading{\href{https://Zukunft39.github.io/projects/reconstruction.html}{多视图三维场景重建与实时引擎集成管线}}{三人本科团队课设 $|$ COLMAP / OpenMVS / RealityCapture / Blender / Unity \& UE}{2023.09 — 2025.01}
+\resumeItemListStart
+\resumeItem{负责多视角采集，评估 COLMAP/OpenMVS 与 3DGS 显存/质量权衡，用 RealityCapture 与 Blender 清理降面并拼装室内资产，支持团队 UE/AirSim 仿真集成。}
+\resumeItem{优化并适配 Unity C\#/HLSL 渲染代码（DepthRender 与三维体渲染光线步进 Shader）及 PLY 网格/点云显示，将团队训练的 NeRF 输出接入交互式三维场景。}
 \resumeItemListEnd
 \section{技术能力}
-{\fontsize{11pt}{15.5pt}\selectfont
-\textbf{编程与工程:} Python、C\#；JavaScript（网页原型）；JSON、HTTP API、openpyxl、Git。\\[2pt]
-\textbf{成像与 AI:} FFT/频域分析、SIM 原理；NumPy、PyTorch（课程实验）；LLM/语音 API 集成。\\[2pt]
-\textbf{三维与引擎:} Unity；熟悉 3DGS、体素表示及 SfM/MVS 的课程概念；UE 蓝图用于策划配置。\\[2pt]
-}
-\newpage
-\begin{center}
-{\Huge\bfseries 唐劭岩}\\[3pt]
-{\small 策划与设计 | 游戏系统、关卡与生产工具}\\[3pt]
-{\small \href{mailto:3674603818@qq.com}{3674603818@qq.com} $|$ +86 153 0569 8620}\\[2pt]
-{\small \href{https://github.com/Zukunft39}{github.com/Zukunft39} $|$ \href{https://zukunft39.github.io}{zukunft39.github.io}}
-\end{center}\vspace{-6pt}
-\section{实习经历}
-\resumeSubheading{\href{https://zukunft39.github.io/projects/tencent.html}{腾讯｜《暗区突围》手游}}{产品一组实习生（游戏产品方向）}{2026.05—2026.08}
-\resumeItemListStart
-\resumeItem{参与活动系统配置、版本迭代与问题排查，累计完成 20+ 项功能需求、修复 90+ 项 Bug。}
-\resumeItem{为艾薇塔相关活动快速搭建网页推箱子 Demo，支持关卡编辑、行为验证与 JSON 导出，辅助方案评审及客户端配置。}
-\resumeItem{面向少前 2 联动局外活动，使用 Python、Tkinter、openpyxl 将结构化叙事内容转为节点及对白 Excel 配置，将原需数十小时的手工流程缩短至分钟级。}
-\resumeItem{支持源内容更新后的配置再生成、输入/输出覆盖保护与结果回读检查，整理工具说明及 Wiki 交接文档。}
-\resumeItemListEnd
-\resumeSubheading{\href{https://zukunft39.github.io/projects/netease.html}{网易雷火｜《界外狂潮》}}{游戏系统策划实习生 · 战斗/系统方向}{2025.03—2025.07}
-\resumeItemListStart
-\resumeItem{基于项目组自研 Lua 工具链与 UE 原生蓝图，负责血姬角色行为状态机的策划侧配置。}
-\resumeItem{参与商业化资源配置、跨职能协作与效果验收，推动策划规则和角色表现落地。}
-\resumeItemListEnd
-\section{游戏设计项目}
-\resumeSubheading{\href{https://zukunft39.github.io/projects/water.html}{《水滴环游记》｜形态与资源驱动的解谜}}{团队游戏项目 · 总体流程、玩法与关卡配置/搭建}{2024.10—2024.11}
-\resumeItemListStart
-\resumeItem{围绕水的三态、形态能力与资源消耗组织玩法和关卡，把形态切换转化为路线选择与解谜条件。}
-\resumeItem{设计逐步引入交互物件的关卡流程，整理关卡配置与美术需求，协调场景搭建及反馈表现。}
-\resumeItemListEnd
-\resumeSubheading{\href{https://zukunft39.github.io/projects/dream.html}{《入梦者》｜多实体同步解谜}}{团队 Game Jam 项目 · 游戏流程、关卡配置、场景与剧情协作}{2024.11}
-\resumeItemListStart
-\resumeItem{将浅睡/深睡、灵体/实体与多实体同步操作组织为解谜规则，通过空间关系与状态变化构建关卡。}
-\resumeItem{负责流程与关卡配置、场景布设及剧情/资源沟通，将分阶段规则转化为可搭建的关卡内容。}
-\resumeItemListEnd
-\resumeSubheading{\href{https://zukunft39.github.io/projects/math.html}{《算学道旅》｜算学知识的交互化}}{Unity 3D 团队项目 · 总体设计、关卡/场景搭建与协作}{约 2024.02—2024.05}
-\resumeItemListStart
-\resumeItem{将勾股、割圆、鸡兔等算学内容转化为可操作的关卡目标，参与总体流程设计和场景搭建。}
-\resumeItem{协作衔接玩法、美术需求与交互反馈，让知识概念通过操作而非仅靠文字讲解被理解。}
-\resumeItemListEnd
-\section{策划与工具能力}
-{\fontsize{11pt}{15.5pt}\selectfont
-\textbf{策划设计:} 系统/玩法规则、关卡配置与场景搭建、角色状态机、资源配置、跨职能沟通与验收。\\[2pt]
-\textbf{原型与工具:} Unity、UE 原生蓝图、Lua 工具链配置；网页/JSON 原型、Python/Excel 自动化。\\[2pt]
+{\fontsize{9.1pt}{11.9pt}\selectfont
+\textbf{编程与工程工具：}Python（含 UE Editor Python）、C\#、C/C++（课程基础）、JavaScript/HTML5、Lua、SQL；JSON、HTTP/REST API、openpyxl、Tkinter、Matplotlib、MQTT、Git、Linux。\\[1.5pt]
+\textbf{AI、机器学习与多模态：}PyTorch、NumPy、scikit-learn、Stable-Baselines3；LLM/VLM 与语音 API（DeepSeek、OpenAI、Groq/Whisper）；Agentic 与 Coding-Agent 工作流（Claude Code、Skill 自动化、结构化评测）。\\[1.5pt]
+\textbf{三维视觉与引擎仿真：}Unity（XR Interaction Toolkit、HLSL/Shader）、Unreal Engine（蓝图、Editor Python）、Blender、COLMAP、OpenMVS、RealityCapture、PyBullet；二维 FFT/傅里叶光学；熟悉 NeRF、3DGS、可微渲染与 SfM/MVS 概念。\\[1.5pt]
 }
 \end{document}
