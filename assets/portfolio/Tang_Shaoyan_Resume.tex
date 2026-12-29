@@ -16,14 +16,14 @@
 % OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 % SOFTWARE.
 % Original: https://github.com/jakeryang/resume
-% Template: Jake's Resume, A4 single-column adaptation.
+% Template: Jake's Resume, A4 single-column adaptation (NUS ECE CEG5001 Academic/Engineering CV).
 % Compile with XeLaTeX. PDF delivered using ReportLab: no local LaTeX engine.
-\documentclass[a4paper,11pt]{article}
+\documentclass[a4paper,10pt]{article}
 \usepackage{fontspec}
 \setmainfont{Times New Roman}
 \usepackage{xeCJK}
 \setCJKmainfont{SimSun}[BoldFont=SimHei]
-\usepackage[a4paper,left=15mm,right=15mm,top=11.3mm,bottom=11.3mm]{geometry}
+\usepackage[a4paper,left=13.8mm,right=13.8mm,top=9.2mm,bottom=9.2mm]{geometry}
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
@@ -33,90 +33,67 @@
 \setlength{\parskip}{0pt}
 \raggedright\raggedbottom\urlstyle{same}
 \titleformat{\section}{\large\scshape\raggedright}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{8pt}{4pt}
-\newcommand{\resumeSubheading}[3]{\textbf{#1}\hfill{\small #3}\\{\small\textit{#2}}\par\vspace{3pt}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=13pt,label=\textbullet,itemsep=2.5pt,topsep=3pt,parsep=0pt]\fontsize{10.5pt}{13.2pt}\selectfont}
+\titlespacing*{\section}{0pt}{5.5pt}{2.5pt}
+\newcommand{\resumeSubheading}[3]{\textbf{#1}\hfill{\small #3}\\{\small\textit{#2}}\par\vspace{1.8pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=12pt,label=\textbullet,itemsep=1.4pt,topsep=1.8pt,parsep=0pt]\fontsize{9.4pt}{11.3pt}\selectfont}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{2pt}}
 \newcommand{\resumeItem}[1]{\item #1}
-\hypersetup{pdfauthor={Tang Shaoyan}}
+\hypersetup{pdftitle={Tang Shaoyan - NUS ECE CEG5001 CV},pdfauthor={Tang Shaoyan}}
 \begin{document}
 
 \begin{center}
-{\Huge\bfseries Tang Shaoyan}\\[3pt]
-{\small Technical Practice | Computational Imaging, AI \& 3D Interaction}\\[3pt]
-{\small \href{mailto:3674603818@qq.com}{3674603818@qq.com} $|$ +86 153 0569 8620}\\[2pt]
-{\small \href{https://github.com/Zukunft39}{github.com/Zukunft39} $|$ \href{https://zukunft39.github.io}{zukunft39.github.io}}
+{\Huge\bfseries Tang Shaoyan}\\[2pt]
+{\small M.Sc. in Computer Engineering (NUS) $|$ AI Systems, Multimodal Workflows \& 3D Interactive Simulation}\\[2pt]
+{\small Email: \href{mailto:tangshaoyan@u.nus.edu}{tangshaoyan@u.nus.edu} $|$ Phone: +65 8515 7070}\\[2pt]
+{\small Portfolio: \href{https://Zukunft39.github.io}{\textbf{https://Zukunft39.github.io}} $|$ GitHub: \href{https://github.com/Zukunft39}{github.com/Zukunft39}}
 \end{center}\vspace{-6pt}
+
 \section{Education}
-\resumeSubheading{National University of Singapore (NUS)}{Master's Student, Computer Engineering}{Aug. 2026 - Feb. 2028 (Expected)}
-\resumeSubheading{University of Electronic Science and Technology of China}{Bachelor of Engineering in Software Engineering}{Sep. 2022 - Jun. 2026}
-\section{Technical Projects \& Coursework}
-\resumeSubheading{\href{https://github.com/Zukunft39/VRMicroscope}{VRMicroscope | Computational Imaging \& AI}}{Unity / C\# / Python | Educational VR simulation}{Jul. 2024 - Oct. 2026}
+\resumeSubheading{National University of Singapore (NUS)}{M.Sc. in Computer Engineering (Machine Intelligence and Applications Track)}{Aug. 2026 - Feb. 2028 (Expected)}
 \resumeItemListStart
-\resumeItem{Implemented a separable radix-2 2D FFT, Hann windowing and log-magnitude normalization to visualize spatial-frequency spectra from specimen textures.}
-\resumeItem{Modeled SIM frequency mixing with shifted complex spectra, bilinear sampling and pupil support; visualized coverage across three orientations for teaching.}
-\resumeItem{Built a Python HTTP backend with DeepSeek and Groq/Whisper APIs; validated structured responses against scene state for voice guidance, component localization and highlighting.}
+\resumeItem{Relevant Coursework: CEG5304 Deep Learning, CEG5306 Robotics \& Embodied AI, EE4211 ML \& IoT Data, CEG5301 Machine Learning (Sem 2), CEG5101/CEG5104 Networks \& Wireless Communications.}
 \resumeItemListEnd
-\resumeSubheading{\href{https://zukunft39.github.io/projects/denoising.html}{Image Denoising \& Representation Learning}}{NUS CEG5304 coursework | NumPy / PyTorch}{Aug. 2026 - Sep. 2026}
+\resumeSubheading{University of Electronic Science and Technology of China (UESTC)}{B.Eng. in Software Engineering $|$ GPA: 3.87/4.00 (86.4/100)}{Sep. 2022 - Jun. 2026}
 \resumeItemListStart
-\resumeItem{Implemented NumPy forward/backpropagation with finite-difference gradient checks, then convolutional autoencoders and denoising autoencoders on Fashion-MNIST.}
-\resumeItem{Compared clean, masked and Gaussian-noise reconstruction, 16/64-dimensional bottlenecks and frozen-encoder linear probes; analyzed generalization under noise distribution shifts.}
+\resumeItem{Core Courses: Graphics I/II (96, 93), Compilers (92), Cognitive Computing (90), OS (87), Arch. (86), Prob. \& Stats (85).}
 \resumeItemListEnd
-\resumeSubheading{\href{https://zukunft39.github.io/projects/reconstruction.html}{Multi-view Reconstruction \& Engine Integration}}{Three-person undergraduate team project | Capture, preprocessing and scene/display integration}{Approx. Sep. 2023 - Jan. 2025}
+\section{Industry Experience}
+\resumeSubheading{Tencent IEG (Game Frontier Technology Dept - Game AI Engine Dept)}{AI \& Game Systems Intern $|$ Coding Agents, Evaluation \& AI Integration}{Dec. 2026 - Present}
 \resumeItemListStart
-\resumeItem{Contributed image capture, preprocessing and Unity mesh/point-cloud visualization; investigated PLY import using team outputs from open-source NeRF tools.}
-\resumeItem{Selected reconstruction targets and prepared RealityCapture/Blender environment assets for team integration into UE/AirSim simulation scenes.}
+\resumeItem{Built Python and Coding-Agent (Claude Code) skill-automation workflows integrating LLM/VLM APIs to prototype and deploy AI capabilities for game production teams.}
+\resumeItem{Designed structured evaluation scripts and validation workflows to benchmark agentic/multimodal pipeline outputs and bridge frontier AI tools with traditional game development pipelines.}
 \resumeItemListEnd
-\resumeSubheading{\href{https://zukunft39.github.io/projects/control.html}{Simulation Control, Memory \& Safety Constraints}}{NUS CEG5306 coursework | Python / NumPy}{Autumn 2026}
+\resumeSubheading{\href{https://Zukunft39.github.io/projects/tencent.html}{Tencent IEG (MoreFun Studios - Arena Breakout Mobile)}}{Game Product Intern (Product Team 1) $|$ Tooling \& Configuration Systems}{May 2026 - Aug. 2026}
 \resumeItemListStart
-\resumeItem{Conducted PPO hover and target-control experiments in gym-pybullet-drones, inspecting trajectories and control errors rather than reward alone.}
-\resumeItem{Implemented a 2D CBF safety filter and compared memory-based Q-learning, observation-only policies and RNN REINFORCE in partially observable tasks.}
+\resumeItem{Engineered a Python (Tkinter, openpyxl, dataclasses) config compiler turning structured specs into validated data tables with schema/overwrite guards, cutting manual prep from tens of hours to minutes.}
+\resumeItem{Built a JS/HTML5 state-machine prototype with level editor, undo/redo snapshots, JSON I/O, and an automated solver to verify logic and streamline client config export.}
+\resumeItemListEnd
+\resumeSubheading{\href{https://Zukunft39.github.io/projects/netease.html}{NetEase Games (ThunderFire Studio - FragPunk)}}{Game System Planning Intern $|$ Combat State Machines \& Asset Tooling (UE / Lua)}{Mar. 2025 - Jul. 2025}
+\resumeItemListStart
+\resumeItem{Implemented character behavior state machines via UE Blueprints and Lua; built a UE Editor Python utility automating shader/material/texture swapping and asset packaging, cutting runs from 30+ min to minutes.}
+\resumeItemListEnd
+\section{Selected Technical \& Research Projects}
+\resumeSubheading{\href{https://github.com/Zukunft39/VRMicroscope}{VRMicroscope: Computational Imaging \& LLM-Guided VR Simulation}}{Unity / C\# / Python / XR Interaction Toolkit $|$ Undergraduate Thesis (86.18/100)}{Jul. 2024 - Oct. 2026}
+\resumeItemListStart
+\resumeItem{Implemented separable radix-2 2D FFT, Hann windowing, log-magnitude normalization, and shifted-spectrum SIM frequency mixing in C\#/Unity for real-time spatial-frequency optics simulation.}
+\resumeItem{Built a Python HTTP backend integrating DeepSeek LLM and Groq Whisper APIs with runtime 3D scene-state JSON validation for voice-guided component localization and visual highlighting.}
+\resumeItem{Developed modular VR optical assembly, interactive inspection tutorials, and numerical-aperture labs in Unity XR Toolkit.}
+\resumeItemListEnd
+\resumeSubheading{\href{https://Zukunft39.github.io/projects/denoising.html}{Deep Learning, Multimodal Evaluation \& Safe RL Control Experiments}}{NUS CEG5304 \& CEG5306 Coursework $|$ PyTorch / NumPy / Stable-Baselines3 / PyBullet}{Aug. 2026 - Nov. 2026}
+\resumeItemListStart
+\resumeItem{Built NumPy backprop (gradient-checked) and PyTorch Conv-AE/DAE on Fashion-MNIST; DAE-64 cut 50\%-mask MSE to 0.015 (AE: 0.067) while exposing Gaussian OOD drop (sigma=0.4: 0.121 vs. 0.036).}
+\resumeItem{Trained PPO quadrotor policies in gym-pybullet-drones (verified SB3 v2.0.0 Actor/Critic \& GAE loss), built a 2D CBF safety filter, and compared memory Q-learning vs. 16-unit RNN REINFORCE.}
+\resumeItem{Designed a controlled prompt-ablation and cross-tool evaluation protocol for text-to-image generation and editing with fixed spatial/count/text checks and failure-mode auditing.}
+\resumeItemListEnd
+\resumeSubheading{\href{https://Zukunft39.github.io/projects/reconstruction.html}{Multi-View 3D Scene Reconstruction \& Real-Time Engine Pipeline}}{3-Person Undergraduate Project $|$ COLMAP / OpenMVS / RealityCapture / Blender / Unity \& UE}{Sep. 2023 - Jan. 2025}
+\resumeItemListStart
+\resumeItem{Captured multi-view datasets, evaluated COLMAP/OpenMVS and 3DGS memory/quality trade-offs, and reconstructed/decimated indoor meshes via RealityCapture and Blender for team UE/AirSim simulation.}
+\resumeItem{Adapted Unity C\#/HLSL ray-marching shaders (DepthRender, volumetric display) and PLY mesh/point-cloud rendering to integrate team-trained NeRF outputs into interactive 3D scenes.}
 \resumeItemListEnd
 \section{Technical Skills}
-{\fontsize{10.5pt}{13.2pt}\selectfont
-\textbf{Programming \& Tools:} Python, C\#; JavaScript (web prototypes); JSON, HTTP APIs, openpyxl, Git.\\[2pt]
-\textbf{Imaging \& AI:} FFT/Fourier analysis, SIM principles; NumPy/PyTorch (coursework); LLM/speech APIs.\\[2pt]
-\textbf{3D \& Engines:} Unity; familiar with 3DGS, voxel representations and SfM/MVS through coursework; UE Blueprints for design configuration.\\[2pt]
-}
-\newpage
-\begin{center}
-{\Huge\bfseries Tang Shaoyan}\\[3pt]
-{\small Planning \& Design | Game Systems, Levels \& Production Tools}\\[3pt]
-{\small \href{mailto:3674603818@qq.com}{3674603818@qq.com} $|$ +86 153 0569 8620}\\[2pt]
-{\small \href{https://github.com/Zukunft39}{github.com/Zukunft39} $|$ \href{https://zukunft39.github.io}{zukunft39.github.io}}
-\end{center}\vspace{-6pt}
-\section{Industry Experience}
-\resumeSubheading{\href{https://zukunft39.github.io/projects/tencent.html}{Tencent | Arena Breakout Mobile}}{Game Product Intern (Product Team 1)}{May 2026 - Aug. 2026}
-\resumeItemListStart
-\resumeItem{Maintained event-system configurations across production releases, completing 20+ functional requirements and resolving 90+ bugs through iteration and debugging.}
-\resumeItem{Rapidly built a browser-based Sokoban demo for an Evita-related event, with level editing, behavior checks and JSON export for design review and client configuration.}
-\resumeItem{Built a Python/Tkinter/openpyxl workflow for the Girls' Frontline 2 collaboration's out-of-match events, converting structured narrative content into node/dialogue Excel configurations and reducing manual work from tens of hours to minutes.}
-\resumeItem{Supported regeneration after source updates, protected inputs/existing outputs and checked generated workbooks; documented tools and handover workflows in the project Wiki.}
-\resumeItemListEnd
-\resumeSubheading{\href{https://zukunft39.github.io/projects/netease.html}{NetEase ThunderFire | FragPunk}}{Game System Planning Intern | Combat / Systems}{Mar. 2025 - Jul. 2025}
-\resumeItemListStart
-\resumeItem{Configured a character's behavior state machine using the team's Lua toolchain and native UE Blueprints on the design side.}
-\resumeItem{Configured monetization resources and collaborated on implementation reviews and visual checks to translate design rules into in-game behavior.}
-\resumeItemListEnd
-\section{Game Design Projects}
-\resumeSubheading{\href{https://zukunft39.github.io/projects/water.html}{Water Adventure | State \& Resource Puzzles}}{Team game project | Game flow, gameplay and level configuration / scene assembly}{Oct. 2024 - Nov. 2024}
-\resumeItemListStart
-\resumeItem{Designed around three water states, form-specific abilities and resource costs, turning transformations into route choices and puzzle conditions.}
-\resumeItem{Organized levels that progressively introduce interactive objects; prepared level configurations and art requirements, coordinating scene assembly and feedback.}
-\resumeItemListEnd
-\resumeSubheading{\href{https://zukunft39.github.io/projects/dream.html}{Dreamer | Synchronized Multi-entity Puzzles}}{Team Game Jam project | Game flow, levels, scenes and narrative coordination}{Nov. 2024}
-\resumeItemListStart
-\resumeItem{Organized light/deep sleep, spirit/physical forms and synchronized entity control into spatial puzzles driven by state changes.}
-\resumeItem{Configured game flow and levels, assembled scenes and coordinated narrative/resource needs to turn staged rules into playable content.}
-\resumeItemListEnd
-\resumeSubheading{\href{https://zukunft39.github.io/projects/math.html}{Mathematical Journey | Interactive Learning}}{Unity 3D team project | Overall design, level / scene assembly and coordination}{Approx. Feb. 2024 - May 2024}
-\resumeItemListStart
-\resumeItem{Translated traditional mathematics concepts into interactive puzzle objectives; contributed overall flow design and level/scene assembly.}
-\resumeItem{Coordinated gameplay, art requirements and interaction feedback so that concepts could be understood through player actions.}
-\resumeItemListEnd
-\section{Design \& Tools}
-{\fontsize{10.5pt}{13.2pt}\selectfont
-\textbf{Design:} Systems/gameplay rules, level configuration, scene assembly, state machines, resource configuration and cross-functional reviews.\\[2pt]
-\textbf{Prototyping:} Unity, native UE Blueprints, Lua toolchain configuration, web/JSON prototypes and Python/Excel automation.\\[2pt]
+{\fontsize{9.4pt}{11.5pt}\selectfont
+\textbf{Programming \& Tools:} Python (incl. UE Editor Python), C\#, C/C++ (coursework), JavaScript/HTML5, Lua, SQL; JSON, HTTP/REST APIs, openpyxl, Tkinter, Matplotlib, MQTT, Git, Linux.\\[1.5pt]
+\textbf{AI, ML \& Multimodal:} PyTorch, NumPy, scikit-learn, Stable-Baselines3; LLM/VLM \& Speech APIs (DeepSeek, OpenAI, Groq/Whisper); Agentic \& Coding-Agent Workflows (Claude Code, Skill automation, structured evaluation).\\[1.5pt]
+\textbf{3D Vision \& Engines:} Unity (XR Interaction Toolkit, HLSL/Shaders), Unreal Engine (Blueprints, Editor Python), Blender, COLMAP, OpenMVS, RealityCapture, PyBullet; 2D FFT/Fourier optics; familiar with NeRF, 3DGS, Differentiable Rendering, SfM/MVS.\\[1.5pt]
 }
 \end{document}

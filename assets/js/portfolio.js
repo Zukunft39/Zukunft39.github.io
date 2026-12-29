@@ -40,7 +40,7 @@ if (filterButtons.length && filterItems.length) {
       item.hidden = !show;
       if (show) visible += 1;
     });
-    if (resultCount) resultCount.textContent = `${visible} 个项目与实验`;
+    if (resultCount) resultCount.textContent = document.documentElement.lang === "zh-CN" ? `${visible} 个项目与实验` : `${visible} projects & experiments`;
   }));
 }
 
@@ -233,4 +233,36 @@ if (caseLinks.length && 'IntersectionObserver' in window) {
   window.addEventListener('resize', measure, {passive: true});
   motion.addEventListener('change', schedule);
   measure();
+})();
+
+// Bilingual EN / 中文 switcher
+(() => {
+  const toggle = document.querySelector('[data-lang-toggle]');
+  const nodes = [...document.querySelectorAll('[data-en][data-zh]')];
+  if (!toggle || !nodes.length) return;
+  const applyLang = lang => {
+    const isZh = lang === 'zh';
+    document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+    nodes.forEach(el => {
+      const val = isZh ? el.dataset.zh : el.dataset.en;
+      if (val !== undefined) el.innerHTML = val;
+    });
+    toggle.textContent = isZh ? 'EN' : '中文';
+    toggle.setAttribute('aria-label', isZh ? 'Switch language to English' : '切换为中文');
+    const rc = document.querySelector('[data-result-count]');
+    if (rc) {
+      const vis = document.querySelectorAll('[data-category]:not([hidden])').length;
+      if (vis) rc.textContent = isZh ? `${vis} 个项目与实验` : `${vis} projects & experiments`;
+    }
+    try { localStorage.setItem('hugesugar_lang', lang); } catch (_) {}
+  };
+  let initial = 'en';
+  try {
+    const saved = localStorage.getItem('hugesugar_lang');
+    if (saved === 'zh' || saved === 'en') initial = saved;
+  } catch (_) {}
+  if (initial === 'zh') applyLang('zh');
+  toggle.addEventListener('click', () => {
+    applyLang(document.documentElement.lang === 'zh-CN' ? 'en' : 'zh');
+  });
 })();

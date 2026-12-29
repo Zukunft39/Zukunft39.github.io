@@ -182,3 +182,22 @@
  .brand-wordmark{gap:5px}
  .nav-toggle{padding:6px 9px}
 }
+
+/* NUS academic/engineering portfolio enhancements */
+.lang-toggle{background:transparent;border:1px solid var(--accent);color:var(--accent);padding:8px 11px;font-size:11px;font-weight:600;letter-spacing:.04em;white-space:nowrap;transition:background .2s,color .2s}
+.lang-toggle:hover{background:var(--accent);color:var(--white)}
+.nav .resume-links .resume-primary{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.nav .resume-links .resume-primary:hover{background:var(--accent);border-color:var(--accent);color:var(--white)}
+.practice-grid-3{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.practice-grid-3 .practice-item h3{font-size:clamp(20px,1.85vw,25px);margin-top:16px}
+.practice-grid-3 .practice-item p{max-width:none;font-size:12.5px;line-height:1.85;margin-top:11px}
+.practice-grid-3 .mini-pipeline{margin:18px 0 4px;font-size:10px;gap:6px}
+.practice-grid-3 .mini-pipeline span{padding:9px 6px}
+.en-summary{background:var(--white);border:1px solid var(--line);border-left:3px solid var(--accent);padding:22px 26px;margin:0 0 26px}
+.en-summary h2{font-size:19px;font-weight:600;margin:8px 0 12px;letter-spacing:-.02em;line-height:1.35}
+.en-summary ul{margin:0;padding-left:1.25em}
+.en-summary li{font-size:13.5px;line-height:1.75;color:#3f433b}
+.en-summary li+li{margin-top:6px}
+.en-summary-link{margin:14px 0 0}
+@media(max-width:1050px){.practice-grid-3{grid-template-columns:1fr;gap:26px}}
+@media(max-width:760px){.lang-toggle{padding:5px 8px;font-size:10px}.en-summary{padding:16px 18px}.en-summary h2{font-size:16px}.en-summary li{font-size:12.5px}}
